@@ -31,4 +31,4 @@ With some recent(ish) changes, running celery workers should execute with defaul
 
 Adding to, modifying queued items, and other operational tasks on the running bots can be handled with commands provided by the `tor_core` repository, which are (at the time of writing) yet to be written.
 
-Any change to any one bot's tasks will require a restart of _all_ bots in order to pick up those changes. Reasons for that are related to all bots needing to be aware of all tasks available, or risking the task queued being thought of as unknown and one of the workers discarding it.
+Any change to any one bot's tasks will require a restart of _all_ bots in order to pick up those changes. Reasons for that are related to all bots needing to be aware of all tasks available, or risking the task queued being thought of as unknown and one of the workers discarding it. (Note: This is purely theoretical and needs to be tested. For all we know things might work out fine if only one bot is restarted.)
