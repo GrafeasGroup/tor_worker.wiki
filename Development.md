@@ -2,6 +2,10 @@ This section denotes how to develop for the Celery applications of the tor bots.
 
 The following sections are an attempt to simplify the vast depths of what the official Celery documentation covers. These sections exist to show only exactly what you need to know to develop certain aspects of the ToR rewrite using Celery.
 
+## Any development
+
+Since everything lives in the `celery-rewrite` branches of each repo (if there is no such branch, no work has been done yet for that repo), any pull requests should target the `celery-rewrite` branch instead of the usual `master` branch.
+
 ## Tasks development
 
 - `from a.b import c as foo` for a Celery task is just `foo = signature(‘a.b.c’)`. Even if the task is in the same file as the method you're calling, still import it in this manner for testing purposes. More on that later.
