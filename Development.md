@@ -30,3 +30,5 @@ As goes without saying, keep test coverage up as high as makes sense, try to cov
 With some recent(ish) changes, running celery workers should execute with default settings just like the legacy commands they replace. The `tor` repo will provide `tor-moderator` command which will start a worker processing the anonymous, ToR user's, and moderator role's respective queues. `tor-apprentice` will do the same for the `tor_ocr` repository and same with `tor-archivist` and the `tor_archivist` repo.
 
 Adding to, modifying queued items, and other operational tasks on the running bots can be handled with commands provided by the `tor_core` repository, which are (at the time of writing) yet to be written.
+
+Any change to any one bot's tasks will require a restart of _all_ bots in order to pick up those changes. Reasons for that are related to all bots needing to be aware of all tasks available, or risking the task queued being thought of as unknown and one of the workers discarding it.
