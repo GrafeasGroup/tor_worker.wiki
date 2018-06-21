@@ -8,7 +8,7 @@ This section denotes how to develop for the Celery applications of the tor bots.
 - each task has a set of resources available via `self` by default. At time of writing, that includes an HTTP client (`requests.Session` instance), praw client, and Redis client, lazily instantiated only when it is used for the first time.
 - the `@app.task()` decorator before every celery task will stay the same 98% of the time. Just copy-paste because you don’t need to know what this does.
 - Tasks should never return anything. Return values should be passed to calls to other tasks, or written out to other resources (praw instances, Redis clients, http calls, etc.)
-- all tasks should be in a file named `tasks.py` in various modules, for the purpose of automatically discovering all tasks (reasons why this is necessary given elsewhere)
+- all tasks should be in a file named `tasks.py` in any given python module, for the purpose of automatically discovering all tasks (reasons why this is necessary given elsewhere)
 
 ## Task permissions
 
