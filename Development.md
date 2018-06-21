@@ -2,9 +2,11 @@ This section denotes how to develop for the Celery applications of the tor bots.
 
 The following sections are an attempt to simplify the vast depths of what the official Celery documentation covers. These sections exist to show only exactly what you need to know to develop certain aspects of the ToR rewrite using Celery.
 
-## Any development
+## All development
 
 Since everything lives in the `celery-rewrite` branches of each repo (if there is no such branch, no work has been done yet for that repo), any pull requests should target the `celery-rewrite` branch instead of the usual `master` branch.
+
+As goes without saying, keep test coverage up as high as makes sense, try to cover the important areas of the code to make sure it is working when submitting a pull request and continues to work in case we change implementation details. Again, all this within reason. We can always change tests when implementation is modified.
 
 ## Tasks development
 
